@@ -22,6 +22,3 @@ A Swiggy-inspired responsive website landing page created using HTML and CSS. It
 
 ## Project Status
 Frontend UI only. Backend integration and database connectivity are not implemented.
-
-## How to Run
-Open `https://sanjanasuneelcseds2024-create.github.io/Swiggy-Clone/` in your web browser.
